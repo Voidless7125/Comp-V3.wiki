@@ -2,8 +2,6 @@
 
 * The requirements for the SD card. 
 * File/Folder structure of the files in it. 
-
-***
   (Technical)
 * How I parse/read the data from the SD card
 
@@ -17,10 +15,6 @@ Needs to be formatted with FAT32 file system.
 The brain can only read and write up to 16GB, so you can make the partition smaller.  
 
 ## File/Folder structure 
-
-`config.cfg`: 
-
-## Folder structure
 
 ### logo wip
 
@@ -36,7 +30,7 @@ The brain can only read and write up to 16GB, so you can make the partition smal
 
 `config/config.cfg`:
 
-;Config File  
+```;Config File  
 [robotConfig]  
 MAXOPTIONSSIZE=4  
 [logo]  
@@ -58,6 +52,9 @@ lastversionused=2.0pr3.3
 lateststableversion=1.0  
 latestprereleaseversion=2.0pr3.3
 latestdevversion=2.0pr3.3
+```
+
+`log.txt`: File for logs, in case the program needs debugging, these logs are helpful. 
 
 ## Q&A
 
@@ -66,8 +63,6 @@ A: No, it is not. However, if you want beta fetures, you will need it for the be
 
 ## Known Bugs with SD card.
 1: If the folders for the SD card do not exist, the program will fail to load it.  
-
-`log.txt`: File for logs, in case the program needs debugging, these logs are helpful. 
 
 # How the parser works
 
