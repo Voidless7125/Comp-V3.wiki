@@ -10,16 +10,63 @@
 ***
 ## Requirements for SD card
 
-The SD card has to be formatted in FAT32. Most SD cards come in FAT32, so you shouldn't need to reformat it. If you do, here is a how-to on windows: [linkhere]
+### SD card requirments
 
-The V5 brain can only read up to 16GB of a partition, so you don't need to buy a insane SD card. 
+Card should be SDHC, but not a requirement.  
+Needs to be formatted with FAT32 file system.  
+The brain can only read and write up to 16GB, so you can make the partition smaller.  
 
 ## File/Folder structure 
 
-`\config`: This folder should have the configuration file (`config.cfg`)   
-`\assets`: This folder should have assets files for logos, (`.gif`, `.png` are supported)  
+`config.cfg`: 
 
-`config.cfg`: WIP!  
+## Folder structure
+
+### logo wip
+
+`/assets`: Store .png files, or .gif for any images for printing your logo to the brain.  
+
+### backup wip
+
+`/backup`: Stores latest source code in case you need it.  
+
+### Config file syntax wip
+
+`/config`: Stores config.ini file for the settings of the robot.  
+
+`config/config.cfg`:
+
+;Config File  
+[robotConfig]  
+MAXOPTIONSSIZE=4  
+[logo]  
+PRINTLOGO=true  
+LOCALLOGO=false  
+[controller]  
+CTRLR1POLLINGRATE=25  
+POLLINGRATE=5  
+CTRLR2ENABLE=false  
+[motorconfig]  
+VISIONENABLE=false  
+wip=test  
+[users/team]  
+teamnumber=11  
+[beta]  
+betacode=uF58FlLhU431q28cj599w47Ax5NRi  
+[version]  
+lastversionused=2.0pr3.3
+lateststableversion=1.0  
+latestprereleaseversion=2.0pr3.3
+latestdevversion=2.0pr3.3
+
+## Q&A
+
+Q: Is a SD required?  
+A: No, it is not. However, if you want beta fetures, you will need it for the beta code.  
+
+## Known Bugs with SD card.
+1: If the folders for the SD card do not exist, the program will fail to load it.  
+
 `log.txt`: File for logs, in case the program needs debugging, these logs are helpful. 
 
 # How the parser works
