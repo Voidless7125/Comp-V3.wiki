@@ -1,10 +1,10 @@
 Welcome to the Comp_V3 Wiki!
 
 Getting started for Comp_V3:
-1: Install VScode
-2: Download and install these extensions:
-([VEX Robotics](https://marketplace.visualstudio.com/items?itemName=VEXRobotics.vexcode), [C/C++](https://marketplace.visualstudio.com/items?itemName=ms-vscode.cpptools), [Makefile Tools](https://marketplace.visualstudio.com/items?itemName=ms-vscode.makefile-tools))
-3: Install my [Custom SDK](https://github.com/RanchoDVT/Vex-SDK)
+1: Install VScode  
+2: Download and install these extensions:  
+([VEX Robotics](https://marketplace.visualstudio.com/items?itemName=VEXRobotics.vexcode), [C/C++](https://marketplace.visualstudio.com/itemsitemName=ms-vscode.cpptools), [Makefile Tools](https://marketplace.visualstudio.com/items?itemName=ms-vscode.makefile-tools))  
+3: Install my [Custom SDK](https://github.com/RanchoDVT/Vex-SDK)  
 
 ## Rewrite
 Comp_V3 is the rewritten version of Comp_V2, which includes various new features and enhancements.
