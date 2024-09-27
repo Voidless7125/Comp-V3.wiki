@@ -19,7 +19,7 @@
 ### Retrieving the Current Logging Setting
 
 ```cpp
-ConfigManager::getLogToFile();
+ConfigManager.getLogToFile();
 ```
 
 ### Changing the Logging Setting
