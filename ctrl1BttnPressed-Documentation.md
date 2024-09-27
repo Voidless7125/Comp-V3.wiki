@@ -6,7 +6,7 @@ This function checks for button presses on the primary controller and returns th
 ### Example
 ```cpp
 auto [button, duration] = ctrl1BttnPressed(); 
-## OR!
+// OR!
 std::string buttonPressed = std::get<0>(ctrl1BttnPressed());
 ```
 
