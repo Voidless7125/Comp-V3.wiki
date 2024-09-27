@@ -1,6 +1,6 @@
 Welcome to the Comp_V3 Wiki!
 
-Getting started for Comp_V3:
+Getting started for Comp_V3:  
 1: Install VScode  
 2: Download and install these extensions:  
 ([VEX Robotics](https://marketplace.visualstudio.com/items?itemName=VEXRobotics.vexcode), [C/C++](https://marketplace.visualstudio.com/itemsitemName=ms-vscode.cpptools), [Makefile Tools](https://marketplace.visualstudio.com/items?itemName=ms-vscode.makefile-tools))  
