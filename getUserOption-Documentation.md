@@ -7,11 +7,11 @@ This function takes a setting name and values for that setting, prints them onto
 ```cpp
 void setup()
 {
-## Perfect setup
+// Perfect setup
 int value = getUserOption("very good setting", {"1", "2"})
 if (value = 1)
 {
-## Do value 1
+// Do value 1
 }
 else
 {
